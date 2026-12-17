@@ -1,39 +1,23 @@
-﻿{
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
   "name": "hoc-tot-staging",
-  "main": "src-js/entry.js",
-  "compatibility_date": "2026-11-01",
-  "workers_dev": true,
+  "main": "src-js/index.js",
+  "compatibility_date": "2025-10-08",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    "APP_ENV": "staging",
+    "APP_BASE_URL": "https://workers.dev",
+    "ADMIN_EMAIL": "nhap-gmail-cua-ban@gmail.com"
+  },
   "d1_databases": [
     {
       "binding": "DB",
       "database_name": "hoctot-db-staging",
-      "database_id": "YOUR_D1_DATABASE_ID",
-      "migrations_dir": "migrations"
+      "database_id": "6b33bbf8-9ac6-41cf-85c7-c57e0f19bbe9"
     }
-  ],
-  "assets": {
-    "directory": "./public",
-    "binding": "ASSETS",
-    "run_worker_first": true
-  },
-  "vars": {
-    "GOOGLE_LOGIN_PUBLIC_ORIGIN": "https://YOUR_WORKER_URL.workers.dev",
-    "ADMIN_EMAIL": "YOUR_EMAIL@gmail.com",
-    "GEMINI_MODELS": "gemini-3.6-flash,gemini-3.5-flash,gemini-3.1-pro-preview"
-  },
-  "triggers": {
-    "crons": []
-  },
-  "compatibility_flags": [
-    "nodejs_compat"
-  ],
-  "placement": {
-    "region": "gcp:asia-southeast1"
-  },
-  "observability": {
-    "enabled": true
-  }
+  ]
 }
-
-
-
