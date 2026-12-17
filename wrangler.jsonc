@@ -11,7 +11,7 @@
   "vars": {
     "APP_ENV": "staging",
     "APP_BASE_URL": "https://workers.dev",
-    "ADMIN_EMAIL": "nhap-gmail-cua-ban@gmail.com"
+    "ADMIN_EMAIL": "phamthuyhanhhanh240@gmail.com"
   },
   "d1_databases": [
     {
