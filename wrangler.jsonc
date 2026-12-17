@@ -1,0 +1,39 @@
+﻿{
+  "name": "hoc-tot-staging",
+  "main": "src-js/entry.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "hoctot-db-staging",
+      "database_id": "YOUR_D1_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "vars": {
+    "GOOGLE_LOGIN_PUBLIC_ORIGIN": "https://YOUR_WORKER_URL.workers.dev",
+    "ADMIN_EMAIL": "YOUR_EMAIL@gmail.com",
+    "GEMINI_MODELS": "gemini-3.6-flash,gemini-3.5-flash,gemini-3.1-pro-preview"
+  },
+  "triggers": {
+    "crons": []
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "placement": {
+    "region": "gcp:asia-southeast1"
+  },
+  "observability": {
+    "enabled": true
+  }
+}
+
+
+
