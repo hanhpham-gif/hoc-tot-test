@@ -1,0 +1,21 @@
+.accounts-shell{max-width:1150px;margin:24px auto;padding:16px}.accounts-heading{display:flex;justify-content:space-between;align-items:center;gap:24px}.accounts-heading h1{margin:4px 0 10px}.accounts-heading nav{display:flex;gap:10px;flex-wrap:wrap}.accounts-shell h2{margin:0 0 12px}.accounts-shell h3{margin:0 0 10px}.accounts-shell .muted{line-height:1.6}.accounts-shell label{display:block;font-weight:600;margin-bottom:6px}.accounts-shell input,.accounts-shell select{width:100%;margin:0}.accounts-shell input[type="checkbox"]{width:18px;height:18px;cursor:pointer;vertical-align:middle}.manage-block{padding:16px 0;border-bottom:1px solid #e4ecea}.accounts-shell .row{gap:10px}#account-notice{padding:14px 18px;border-radius:10px;background:#e7f6ee;color:#185f40}#account-notice.error{background:#fff0ed;color:#a32d35}.empty-note{padding:20px;background:#f7faf9;border-radius:12px}.admin-table{width:100%;border-collapse:collapse}.admin-table th,.admin-table td{padding:12px;text-align:left;border-bottom:1px solid #e0e9e6;vertical-align:middle}.admin-table .row{flex-wrap:wrap}.accounts-shell button:disabled{opacity:.6}.accounts-shell [hidden]{display:none!important}
+.admin-policy-toggle{display:inline-flex!important;align-items:center;gap:8px;font-weight:600!important;color:var(--ink);margin:4px 0 0!important;cursor:pointer}
+.admin-back-btn{white-space:nowrap}
+.assign-summary{color:#1d4ed8;font-weight:650}
+.btn-delete-outline{color:#b91c1c;border-color:#fca5a5;background:#fff}
+.btn-delete-outline:hover{background:#fef2f2}
+.assign-matrix-header{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.assign-teacher-name{color:#1d4ed8;font-size:1.35rem}
+.assign-matrix{width:100%;border-collapse:collapse;background:#fff}
+.assign-matrix th,.assign-matrix td{border:1px solid #475569;padding:10px 12px;text-align:center}
+.assign-matrix thead th{background:#f8fafc;color:#1d4ed8;font-weight:700;font-size:.95rem}
+.assign-matrix .matrix-corner{background:#f1f5f9;color:#1e293b;min-width:110px}
+.assign-matrix .matrix-class{color:#1d4ed8;font-weight:700;background:#f8fafc;text-align:center;min-width:96px}
+.accounts-shell .table-wrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-width:650px){.accounts-heading,.assign-matrix-header{align-items:flex-start;flex-direction:column}.accounts-shell{padding:10px;margin:10px auto}.accounts-shell h1{font-size:1.6rem}.admin-table{font-size:.95rem;min-width:560px}.accounts-shell .panel{padding:18px}}
+
+/* Unified account profile keeps a readable form width at every breakpoint. */
+.ht-identity-account{grid-template-columns:minmax(0,1fr);max-width:640px;margin:16px auto;align-items:start}
+.ht-identity-account .login-intro{display:none}
+.ht-identity .login-card{min-width:0}
+.ht-identity label{display:grid;gap:6px}

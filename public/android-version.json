@@ -1,0 +1,7 @@
+{
+  "version_code": 6,
+  "version_name": "4.10.0",
+  "apk_url": "https://hoc-tot-staging.dangthanhcr0114.workers.dev/downloads/hoctot-staging.apk",
+  "notes": "Hỗ trợ chọn cổng Học sinh / Giáo viên, giao diện mobile cho Giáo viên và cắt ảnh chọn vùng bài làm cho Học sinh.",
+  "force": false
+}
